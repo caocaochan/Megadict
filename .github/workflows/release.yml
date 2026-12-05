@@ -62,7 +62,7 @@ jobs:
             --output .cache/yomitan-validator.zip \
             https://github.com/yomidevs/yomitan/releases/download/26.11.10.0/yomitan-chrome-playwright.zip
           echo 'b613873890195cd082bbada5a1e3bc85cd6954588242f9efa928e1605b88b53b  .cache/yomitan-validator.zip' | sha256sum --check
-          unzip -q .cache/yomitan-validator.zip -d .cache/yomitan lib/validate-schemas.js lib/zip.js
+          unzip -q .cache/yomitan-validator.zip -d .cache/yomitan 'lib/*'
           node --version
           node verify.mjs .cache/yomitan dist
 
